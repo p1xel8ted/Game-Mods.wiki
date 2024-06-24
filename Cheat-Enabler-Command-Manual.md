@@ -259,17 +259,17 @@ These are commands I've added to be used in conjunction with the built-in comman
 **Description:** Set the player's clothing gloves.  <br>
 **Usage:** `/setclothinggloves glovesID`<br>
 
-### `setday`<br>
+### `setday`
 **Description:** Set the current day in the game.
-**Usage:** `/setday dayNumber`<br>
+**Usage:** `/setday dayNumber`
 
-### `setdaya`<br>
+### `setdaya`
 **Description:** Set the current day to type A.
-**Usage:** `/setdaya`<br>
+**Usage:** `/setdaya`
 
-### `setdayb`<br>
-**Description:** Set the current day to type B. 
-**Usage:** `/setdayb`<br>
+### `setdayb`
+**Description:** Set the current day to type B.
+**Usage:** `/setdayb`
 
 ### `setdayfoggy`<br>
 **Description:** Set the current day to foggy. 
@@ -279,14 +279,14 @@ These are commands I've added to be used in conjunction with the built-in comman
 **Description:** Set the current day to gloomy rain.
 **Usage:** `/setdaygloomyrain`<br>
 
-### `setdaylightsnow`<br>
-**Description:** Set the current day to light snow. <br> 
-**Usage:** `/setdaylightsnow`<br>
+### `setdaylightsnow`
+**Description:** Set the current day to light snow.
+**Usage:** `/setdaylightsnow`
 
 ### `setdayspeed`<br>
-**Description:** Set the speed of the day cycle.<br>  
-**Valid Speeds:** `0`, `1`, `10`, `100`, `1000`.<br>
-**Usage:** `/setdayspeed speed`<br>
+**Description:** Set the speed of the day cycle.
+**Valid Speeds:** `0`, `1`, `10`, `100`, `1000`.
+**Usage:** `/setdayspeed speed
 
 ### `setdayrain`<br>
 **Description:** Set the current day to rain. <br> 
