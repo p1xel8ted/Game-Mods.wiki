@@ -260,23 +260,23 @@ These are commands I've added to be used in conjunction with the built-in comman
 **Usage:** `/setclothinggloves glovesID`<br>
 
 ### `setday`<br>
-**Description:** Set the current day in the game. <br> 
+**Description:** Set the current day in the game.
 **Usage:** `/setday dayNumber`<br>
 
 ### `setdaya`<br>
-**Description:** Set the current day to type A.<br>  
+**Description:** Set the current day to type A.
 **Usage:** `/setdaya`<br>
 
 ### `setdayb`<br>
-**Description:** Set the current day to type B.<br>  
+**Description:** Set the current day to type B. 
 **Usage:** `/setdayb`<br>
 
 ### `setdayfoggy`<br>
-**Description:** Set the current day to foggy.  <br>
+**Description:** Set the current day to foggy. 
 **Usage:** `/setdayfoggy`<br>
 
 ### `setdaygloomyrain`<br>
-**Description:** Set the current day to gloomy rain. <br>
+**Description:** Set the current day to gloomy rain.
 **Usage:** `/setdaygloomyrain`<br>
 
 ### `setdaylightsnow`<br>
