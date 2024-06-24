@@ -1,5 +1,3 @@
-﻿# Cheat Enabler Commands User Manual
-
 ## Tip
 
 Generate a manual of sorts using the `man` command. For example, to get information on the `additem` command you would enter `/man additem`
@@ -340,92 +338,90 @@ These are commands I've added to be used in conjunction with the built-in comman
 **Valid Stats:** Use `/printallstats` to see a list of valid stats.
 **Usage:** `/setstat statName amount`
 
-### `settime`
-**Description:** Set the current time to a specific hour.  
-**Usage:** `/settime hour`
+### `settime`<br>
+**Description:** Set the current time to a specific hour.  <br>
+**Usage:** `/settime hour`<br>
 
-### `setuiactive`
-**Description:** Set the UI active or inactive.  
-**Usage:** `/setuiactive true|false`
+### `setuiactive`<br>
+**Description:** Set the UI active or inactive.  <br>
+**Usage:** `/setuiactive true|false`<br>
 
-### `setuiactivebutactionbar`
-**Description:** Set the UI active or inactive except for the action bar.  
-**Usage:** `/setuiactivebutactionbar true|false`
+### `setuiactivebutactionbar`<br>
+**Description:** Set the UI active or inactive except for the action bar.  <br>
+**Usage:** `/setuiactivebutactionbar true|false`<br>
 
-### `setworldprogress`
-**Description:** Set the progress for the game world.  
-**Usage:** `/setworldprogress progressName`
+### `setworldprogress`<br>
+**Description:** Set the progress for the game world. <br> 
+**Usage:** `/setworldprogress progressName`<br>
 
-### `setzoom`
-**Description:** Set the camera zoom level. 
-**Valid Levels:** `1`, `2`, `3`, `4`.
-**Usage:** `/setzoom zoomLevel`
+### `setzoom`<br>
+**Description:** Set the camera zoom level. <br>
+**Valid Levels:** `1`, `2`, `3`, `4`.<br>
+**Usage:** `/setzoom zoomLevel`<br>
 
-### `skipday`
-**Description:** Skip one day in the game.  
-**Usage:** `/skipday`
+### `skipday`<br>
+**Description:** Skip one day in the game.  <br>
+**Usage:** `/skipday`<br>
 
-### `skipday`
-**Description:** Skip a specified number of days in the game.  
-**Usage:** `/skipday days`
+### `skipday`<br>
+**Description:** Skip a specified number of days in the game.  <br>
+**Usage:** `/skipday days`<br>
 
-### `skipintro`
-**Description:** Skip the game's intro sequence (not the splash screens)  
-**Usage:** `/skipintro`
+### `skipintro`<br>
+**Description:** Skip the game's intro sequence (not the splash screens)  <br>
+**Usage:** `/skipintro`<br>
 
-### `skiptonpccycle`
-**Description:** Skip to a specified NPC cycle.  
-**Valid NPCs:** Use `/printallnpcs` to see a list of valid npcs.
-**Usage:** `/skiptonpccycle npcName cycleNumber`
+### `skiptonpccycle`<br>
+**Description:** Skip to a specified NPC cycle.  <br>
+**Valid NPCs:** Use `/printallnpcs` to see a list of valid npcs.<br>
+**Usage:** `/skiptonpccycle npcName cycleNumber`<br>
 
-### `skiptoworldepilogue`
-**Description:** Skip to a specified world epilogue. Will trigger the specified cutscenes and quests.
-**Valid Breakpoints:** `0`,`1`,`2`,`3`,`4`
-**Affected Quests/Progress:** Use `/getworldepilogueskipbreakpoints` i.e. `/getworldepilogueskipbreakpoints 3`
-**Usage:** `/skiptoworldepilogue breakpoint`
+### `skiptoworldepilogue`<br>
+**Description:** Skip to a specified world epilogue. Will trigger the specified cutscenes and quests.<br>
+**Valid Breakpoints:** `0`,`1`,`2`,`3`,`4`<br>
+**Affected Quests/Progress:** Use `/getworldepilogueskipbreakpoints` i.e. `/getworldepilogueskipbreakpoints 3`<br>
+**Usage:** `/skiptoworldepilogue breakpoint`<br>
 
-### `skiptoworldquest`
-**Description:** Skip to a specified world quest.  
-**Valid Breakpoints:** `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`
-**Affected Quests/Progress:** Use `/getworldquestskipbreakpoints` i.e. `/getworldquestskipbreakpoints 3`
-**Usage:** `/skiptoworldquest breakpoint`
+### `skiptoworldquest`<br>
+**Description:** Skip to a specified world quest.  <br>
+**Valid Breakpoints:** `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`<br>
+**Affected Quests/Progress:** Use `/getworldquestskipbreakpoints` i.e. `/getworldquestskipbreakpoints 3`<br>
+**Usage:** `/skiptoworldquest breakpoint`<br>
 
-### `skiptoworldquestnelvari`
-**Description:** Skip to a specified world quest in Nelvari.  
-**Valid Breakpoints:** `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`
-**Affected Quests/Progress:** Use `/getworldquestskipnelvaribreakpoints` i.e. `/getworldquestskipnelvaribreakpoints 6`
-**Usage:** `/skiptoworldquestnelvari breakpoint`
+### `skiptoworldquestnelvari`<br>
+**Description:** Skip to a specified world quest in Nelvari.  <br>
+**Valid Breakpoints:** `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`<br>
+**Affected Quests/Progress:** Use `/getworldquestskipnelvaribreakpoints` i.e. `/getworldquestskipnelvaribreakpoints 6`<br>
+**Usage:** `/skiptoworldquestnelvari breakpoint`<br>
 
-### `skiptoworldquestwithergate`
-**Description:** Skip to a specified world quest in Withergate.  
-**Valid Breakpoints:** `1`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `13`, `14`, `15`, `16`, `17`, `18`, `19`
-**Affected Quests/Progress:** Use `/getworldquestskipwithergatebreakpoints` i.e. `/getworldquestskipwithergatebreakpoints 7`
-**Usage:** `/skiptoworldquestwithergate breakpoint`
+### `skiptoworldquestwithergate`<br>
+**Description:** Skip to a specified world quest in Withergate.  <br>
+**Valid Breakpoints:** `1`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `13`, `14`, `15`, `16`, `17`, `18`, `19`<br>
+**Affected Quests/Progress:** Use `/getworldquestskipwithergatebreakpoints` i.e. `/getworldquestskipwithergatebreakpoints 7`<br>
+**Usage:** `/skiptoworldquestwithergate breakpoint`<br>
 
-### `spawnpet`
-**Description:** Spawn a pet.  
-**Usage:** `/spawnpet petName`
+### `spawnpet`<br>
+**Description:** Spawn a pet.  <br>
+**Usage:** `/spawnpet petName`<br>
 
-### `startquest`
-**Description:** Start a specified quest.  
-**Valid Quests:** Use `/printallquests` to see a list of valid quests.
-**Usage:** `/startquest questName`
+### `startquest`<br>
+**Description:** Start a specified quest.  <br>
+**Valid Quests:** Use `/printallquests` to see a list of valid quests.<br>
+**Usage:** `/startquest questName`<br>
 
-### `teleport`
-**Description:** Teleport the player to a specified scene.
-**Valid Scenes:** Use `/printallscenes` to see a list of valid scenes.
-**Usage:** `/teleport sceneName`
+### `teleport`<br>
+**Description:** Teleport the player to a specified scene.<br>
+**Valid Scenes:** Use `/printallscenes` to see a list of valid scenes.<br>
+**Usage:** `/teleport sceneName`<br>
 
-### `TestPlaceAllDecorations`
-**Description:** Test place all decorations.  
-**Usage:** `/TestPlaceAllDecorations`
+### `TestPlaceAllDecorations`<br>
+**Description:** Test place all decorations. <br> 
+**Usage:** `/TestPlaceAllDecorations`<br>
 
-### `unlockmines`
-**Description:** Unlock all mines in the game.  
-**Usage:** `/unlockmines`
+### `unlockmines`<br>
+**Description:** Unlock all mines in the game.  <br>
+**Usage:** `/unlockmines`<br>
 
-### `unpausetime`
-**Description:** Resume the progression of time in the game.  
+### `unpausetime`<br>
+**Description:** Resume the progression of time in the game.  <br>
 **Usage:** `/unpausetime`<br>
-
-please add <br> to each line that doesnt have it it
