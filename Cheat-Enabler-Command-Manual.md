@@ -1,21 +1,22 @@
-## Tip
+## Tip<br>
 
-Generate a manual of sorts using the `man` command. For example, to get information on the `additem` command you would enter `/man additem`
+Generate a manual of sorts using the `man` command. For example, to get information on the `additem` command you would enter `/man additem`<br>
 
-### `man`
+### `man`<br>
 **Description:** Display the manual for a specified command<br>
-**Usage:** `/man command`
+**Usage:** `/man command`<br>
 
-## Custom Commands
-These are commands I've added to be used in conjunction with the built-in commands.
+## Custom Commands<br>
+These are commands I've added to be used in conjunction with the built-in commands.<br>
 
-### `additembyid`
-**Description:** Add a specified item to the player's inventory by item ID. Use `/finditemid` to find an items ID and name. i.e. `/finditemid albino` will return all items with the word albino in them.<br>
-**Usage:** `/additembyid itemID [amount]`
+### `additembyid`<br>
+**Description:** Add a specified item to the player's inventory by item ID.<br>
+**Note:** Use `/finditemid` to find an items ID and name. i.e. `/finditemid albino` will return all items with the word albino in them.<br>
+**Usage:** `/additembyid itemID [amount]`<br>
 
-### `savegame`
+### `savegame`<br>
 **Description:** Save the game.<br>
-**Usage:** `/savegame`
+**Usage:** `/savegame`<br>
 
 ### `getworldquestskipwithergatebreakpoints`<br>
 **Description:** Get the breakpoints for the `skiptoworldquestwithergate` command.<br>
@@ -73,23 +74,25 @@ These are commands I've added to be used in conjunction with the built-in comman
 **Description:** Print all romance NPCs.<br>
 **Usage:** `/printromancenpcs`<br>
 
-## Built-in Commands
+## Built-in Commands<br>
 
 ### `abandonquest`<br>
-**Description:** Abandon a specified quest.This command will abandon the quest and remove it from the player's quest log. Use `/printcompletedquests` to see a list of completed quests.<br>
+**Description:** Abandon a specified quest. This command will abandon the quest and remove it from the player's quest log.<br>
+**Note:** Use `/printcompletedquests` to see a list of completed quests<br>
 **Usage:** `/abandonquest questName`<br>
 
 ### `adddevitems`<br>
-**Description:** Adds a full set of golden tools to the player's inventory.  <br>
+**Description:** Adds a full set of golden tools to the player's inventory.<br>
 **Usage:** `/adddevitems`<br>
 
-### `addexp`
+### `addexp`<br>
 **Description:** Add experience points to a specified profession.<br>
 **Valid Professions:** Use `/printallprofessions` to see a list of valid professions.<br>
 **Usage:** `/addexp professionName amount`<br>
 
 ### `additem`<br>
-**Description:** Add a specified item to the player's inventory by item name. Use `/finditemid` to find an items ID and name. i.e. `/finditemid albino` will return all items with the word albino in them.<br>
+**Description:** Add a specified item to the player's inventory by item name. <br>
+**Note:** Use `/finditemid` to find an items ID and name. i.e. `/finditemid albino` will return all items with the word albino in them.<br>
 **Usage:** `/additem itemName [amount]`<br>
 
 ### `addmoney`<br>
@@ -118,227 +121,227 @@ These are commands I've added to be used in conjunction with the built-in comman
 **Description:** Set the 'Brinestone Deeps Saved' status.  <br>
 **Usage:** `/brinestonedeepssaved true|false`<br>
 
-### `despawnpet`
-**Description:** Despawn the current pet.  
-**Usage:** `/despawnpet`
+### `despawnpet`<br>
+**Description:** Despawn the current pet.  <br>
+**Usage:** `/despawnpet`<br>
 
-### `divorceNPC`
-**Description:** Divorce the currently married NPC.  
-**Notes:* The `npcName` parameter is currently not used by the code that executes this command.
-**Usage:** `/divorceNPC npcName`
+### `divorceNPC`<br>
+**Description:** Divorce the currently married NPC.  <br>
+**Notes:* The `npcName` parameter is currently not used by the code that executes this command.<br>
+**Usage:** `/divorceNPC npcName`<br>
 
-### `enabledaycycle`
-**Description:** Enable or disable the day cycle.  
-**Usage:** `/enabledaycycle true|false`
+### `enabledaycycle`<br>
+**Description:** Enable or disable the day cycle.<br>  
+**Usage:** `/enabledaycycle true|false`<br>
 
-### `FixPets`
-**Description:** Fix the pets. This command will bring all pets to the player's location.
-**Usage:** `/FixPets`
+### `FixPets`<br>
+**Description:** Fix the pets. This command will bring all pets to the player's location.<br>
+**Usage:** `/FixPets`<br>
 
-### `getrelationships`
-**Description:** Get all relationships in the game.  
-**Usage:** `/getrelationships`
+### `getrelationships`<br>
+**Description:** Get all relationships in the game.  <br>
+**Usage:** `/getrelationships`<br>
 
-### `getstat`
-**Description:** Get the current value of a specified stat.  
-**Valid Stats:** Use `/printallstats` to see a list of valid stats.
-**Usage:** `/getstat statName`
+### `getstat`<br>
+**Description:** Get the current value of a specified stat. <br> 
+**Valid Stats:** Use `/printallstats` to see a list of valid stats.<br>
+**Usage:** `/getstat statName`<br>
 
-### `godmode`
-**Description:** Enable or disable god mode. Sets noClip (move through walls etc.) to true, and increases move speed and jump height.
-**Usage:** `/godmode true|false`
+### `godmode`<br>
+**Description:** Enable or disable god mode. Sets noClip (move through walls etc.) to true, and increases move speed and jump height.<br>
+**Usage:** `/godmode true|false`<br>
 
-### `hidePlayer`
-**Description:** Hide the player.  
-**Usage:** `/hidePlayer`
+### `hidePlayer`<br>
+**Description:** Hide the player. <br> 
+**Usage:** `/hidePlayer`<br>
 
-### `lockmines`
-**Description:** Lock all mines in the game.  
-**Usage:** `/lockmines`
+### `lockmines`<br>
+**Description:** Lock all mines in the game. <br> 
+**Usage:** `/lockmines`<br>
 
-### `marryNPC`
-**Description:** Marry a specified NPC.  
-**Valid NPCs:** Use `/printromancenpcs` to see a list of valid NPCs.
-**Usage:** `/marryNPC npcName`
+### `marryNPC`<br>
+**Description:** Marry a specified NPC.  <br>
+**Valid NPCs:** Use `/printromancenpcs` to see a list of valid NPCs.<br>
+**Usage:** `/marryNPC npcName`<br>
 
-### `noclip`
-**Description:** Enable or disable noClip (move through walls etc.) mode.  
-**Usage:** `/noclip true|false`
+### `noclip`<br>
+**Description:** Enable or disable noClip (move through walls etc.) mode.  <br>
+**Usage:** `/noclip true|false`<br>
 
-### `pausetime`
-**Description:** Pause the progression of time in the game.  
-**Usage:** `/pausetime`
+### `pausetime`<br>
+**Description:** Pause the progression of time in the game.  <br>
+**Usage:** `/pausetime`<br>
 
-### `resetalldecoration`
-**Description:** Reset all decorations in the game.  
-**Usage:** `/resetalldecoration`
+### `resetalldecoration`<br>
+**Description:** Reset all decorations in the game.  <br>
+**Usage:** `/resetalldecoration`<br>
 
-### `resetanimals`
-**Description:** Reset all animals.  
-**Usage:** `/resetanimals`
+### `resetanimals`<br>
+**Description:** Reset all animals.  <br>
+**Usage:** `/resetanimals`<br>
 
-### `resetcharacterprogress`
-**Description:** Reset the progress for a specified character.  
-**Usage:** `/resetcharacterprogress progressName`
+### `resetcharacterprogress`<br>
+**Description:** Reset the progress for a specified character.<br>  
+**Usage:** `/resetcharacterprogress progressName`<br>
 
-### `resetfoodstats`
-**Description:** Reset the player's food stats. Removes all stats gained from food.
-**Usage:** `/resetfoodstats`
+### `resetfoodstats`<br>
+**Description:** Reset the player's food stats. Removes all stats gained from food.<br>
+**Usage:** `/resetfoodstats`<br>
 
-### `resetfarminginfo`
-**Description:** Reset all farming information. This will destroy all farm tiles in the active scene.
-**Usage:** `/resetfarminginfo`
+### `resetfarminginfo`<br>
+**Description:** Reset all farming information. This will destroy all farm tiles in the active scene.<br>
+**Usage:** `/resetfarminginfo`<br>
 
-### `resethelpnotifications`
-**Description:** Reset all help notifications.
-**Note:** The `mailName` parameter is currently not used by the code that executes this command.
-**Usage:** `/resethelpnotifications mailName`
+### `resethelpnotifications`<br>
+**Description:** Reset all help notifications.<br>
+**Note:** The `mailName` parameter is currently not used by the code that executes this command.<br>
+**Usage:** `/resethelpnotifications mailName`<br>
 
-### `resetinventory`
-**Description:** Reset the player's inventory.  
-**Usage:** `/resetinventory`
+### `resetinventory`<br>
+**Description:** Reset the player's inventory.  <br>
+**Usage:** `/resetinventory`<br>
 
-### `resetmail`
-**Description:** Reset all mails.  
-**Usage:** `/resetmail`
+### `resetmail`<br>
+**Description:** Reset all mails.  <br>
+**Usage:** `/resetmail`<br>
 
-### `resetmoney`
-**Description:** Reset the player's money to zero.  
-**Usage:** `/resetmoney`
+### `resetmoney`<br>
+**Description:** Reset the player's money to zero.  <br>
+**Usage:** `/resetmoney`<br>
 
-### `resetpermanentstatbonuses`
-**Description:** Reset all permanent stat bonuses for the current character.  
-**Usage:** `/resetpermanentstatbonuses`
+### `resetpermanentstatbonuses`<br>
+**Description:** Reset all permanent stat bonuses for the current character. <br> 
+**Usage:** `/resetpermanentstatbonuses`<br>
 
-### `resetprogress`
-**Description:** Reset the game's progress.  
-**Usage:** `/resetprogress`
+### `resetprogress`<br>
+**Description:** Reset the game's progress.  <br>
+**Usage:** `/resetprogress`<br>
 
-### `resetquests`
-**Description:** Reset **all** quests.  
-**Usage:** `/resetquests`
+### `resetquests`<br>
+**Description:** Reset **all** quests.  <br>
+**Usage:** `/resetquests`<br>
 
-### `resetrelationships`
-**Description:** Reset **all** relationships in the game.  
-**Usage:** `/resetrelationships`
+### `resetrelationships`<br>
+**Description:** Reset **all** relationships in the game.  <br>
+**Usage:** `/resetrelationships`<br>
 
-### `resetskills`
-**Description:** Reset **all** skills.  
-**Usage:** `/resetskills`
+### `resetskills`<br>
+**Description:** Reset **all** skills.<br> 
+**Usage:** `/resetskills`<br>
 
-### `resetworldprogress`
-**Description:** Reset the progress for the game world.  
-**Usage:** `/resetworldprogress progressName`
+### `resetworldprogress`<br>
+**Description:** Reset the progress for the game world. <br> 
+**Usage:** `/resetworldprogress progressName`<br>
 
-### `sendmail`
-**Description:** Send a mail to the player.  
-**Valid Mail:** Use `/printallmail` to see a list of valid mail ID's.
-**Usage:** `/sendmail mailID`
+### `sendmail`<br>
+**Description:** Send a mail to the player.  <br>
+**Valid Mail:** Use `/printallmail` to see a list of valid mail ID's.<br>
+**Usage:** `/sendmail mailID`<br>
 
-### `setarenaboss`
-**Description:** Set the arena boss by name.  
-**Usage:** `/setarenaboss bossName`
+### `setarenaboss`<br>
+**Description:** Set the arena boss by name. <br> 
+**Usage:** `/setarenaboss bossName`<br>
 
-### `setbirthday`
-**Description:** Set the player's birthday.  
-**Usage:** `/setbirthday season day`
+### `setbirthday`<br>
+**Description:** Set the player's birthday.<br>  
+**Usage:** `/setbirthday season day`<br>
 
-### `setbulletinboardquest`
-**Description:** Set a specified bulletin board quest. 
-**Valid Quests:** Use `/printallbbquests` to see a list of valid quests.
-**Usage:** `/setbulletinboardquest questName`
+### `setbulletinboardquest`<br>
+**Description:** Set a specified bulletin board quest. <br>
+**Valid Quests:** Use `/printallbbquests` to see a list of valid quests.<br>
+**Usage:** `/setbulletinboardquest questName`<br>
 
-### `setcharacterprogress`
-**Description:** Set the progress for a specified character.  
-**Usage:** `/setcharacterprogress progressName`
+### `setcharacterprogress`<br>
+**Description:** Set the progress for a specified character.  <br>
+**Usage:** `/setcharacterprogress progressName`<br>
 
-### `setclothinggloves`
-**Description:** Set the player's clothing gloves.  
-**Usage:** `/setclothinggloves glovesID`
+### `setclothinggloves`<br>
+**Description:** Set the player's clothing gloves.  <br>
+**Usage:** `/setclothinggloves glovesID`<br>
 
-### `setday`
-**Description:** Set the current day in the game.  
-**Usage:** `/setday dayNumber`
+### `setday`<br>
+**Description:** Set the current day in the game. <br> 
+**Usage:** `/setday dayNumber`<br>
 
-### `setdaya`
-**Description:** Set the current day to type A.  
-**Usage:** `/setdaya`
+### `setdaya`<br>
+**Description:** Set the current day to type A.<br>  
+**Usage:** `/setdaya`<br>
 
-### `setdayb`
-**Description:** Set the current day to type B.  
-**Usage:** `/setdayb`
+### `setdayb`<br>
+**Description:** Set the current day to type B.<br>  
+**Usage:** `/setdayb`<br>
 
-### `setdayfoggy`
-**Description:** Set the current day to foggy.  
-**Usage:** `/setdayfoggy`
+### `setdayfoggy`<br>
+**Description:** Set the current day to foggy.  <br>
+**Usage:** `/setdayfoggy`<br>
 
-### `setdaygloomyrain`
-**Description:** Set the current day to gloomy rain.  
-**Usage:** `/setdaygloomyrain`
+### `setdaygloomyrain`<br>
+**Description:** Set the current day to gloomy rain. <br>
+**Usage:** `/setdaygloomyrain`<br>
 
-### `setdaylightsnow`
-**Description:** Set the current day to light snow.  
-**Usage:** `/setdaylightsnow`
+### `setdaylightsnow`<br>
+**Description:** Set the current day to light snow. <br> 
+**Usage:** `/setdaylightsnow`<br>
 
-### `setdayspeed`
-**Description:** Set the speed of the day cycle.  
-**Valid Speeds:** `0`, `1`, `10`, `100`, `1000`.
-**Usage:** `/setdayspeed speed`
+### `setdayspeed`<br>
+**Description:** Set the speed of the day cycle.<br>  
+**Valid Speeds:** `0`, `1`, `10`, `100`, `1000`.<br>
+**Usage:** `/setdayspeed speed`<br>
 
-### `setdayrain`
-**Description:** Set the current day to rain.  
-**Usage:** `/setdayrain`
+### `setdayrain`<br>
+**Description:** Set the current day to rain. <br> 
+**Usage:** `/setdayrain`<br>
 
-### `setdayseasonalparticle`
-**Description:** Set the current day to seasonal particle effect.  
-**Usage:** `/setdayseasonalparticle`
+### `setdayseasonalparticle`<br>
+**Description:** Set the current day to seasonal particle effect.  <br>
+**Usage:** `/setdayseasonalparticle`<br>
 
-### `setdaywindy`
-**Description:** Set the current day to windy.  
-**Usage:** `/setdaywindy`
+### `setdaywindy`<br>
+**Description:** Set the current day to windy.  <br>
+**Usage:** `/setdaywindy`<br>
 
-### `setexp`
-**Description:** Set the experience points for a specified profession.  
-**Valid Professions:** Use `/printallprofessions` to see a list of valid professions.
-**Usage:** `/setexp professionName amount`
+### `setexp`<br>
+**Description:** Set the experience points for a specified profession.<br>  
+**Valid Professions:** Use `/printallprofessions` to see a list of valid professions.<br>
+**Usage:** `/setexp professionName amount`<br>
 
-### `sethealth`
-**Description:** Set the player's health.  
-**Usage:** `/sethealth amount`
+### `sethealth`<br>
+**Description:** Set the player's health.  <br>
+**Usage:** `/sethealth amount`<br>
 
-### `setmana`
-**Description:** Set the player's mana.  
-**Usage:** `/setmana amount`
+### `setmana`<br>
+**Description:** Set the player's mana.  <br>
+**Usage:** `/setmana amount`<br>
 
-### `setmaxfoodstats`
-**Description:** Set the maximum food stats for the player.  
-**Usage:** `/setmaxfoodstats amount`
+### `setmaxfoodstats`<br>
+**Description:** Set the maximum food stats for the player.<br>  
+**Usage:** `/setmaxfoodstats amount`<br>
 
-### `setnpcquest`
-**Description:** Set a specified NPC quest. The quest is generated randomly. 
-**Valid NPCs:** Use `/printallnpcs` to see a list of valid npcs.
-**Usage:** `/setnpcquest questName`
+### `setnpcquest`<br>
+**Description:** Set a specified NPC quest. The quest is generated randomly. <br>
+**Valid NPCs:** Use `/printallnpcs` to see a list of valid npcs.<br>
+**Usage:** `/setnpcquest questName`<br>
 
-### `setpreplaceddecorations`
-**Description:** Set pre-placed decorations.  
-**Usage:** `/setpreplaceddecorations`
+### `setpreplaceddecorations`<br>
+**Description:** Set pre-placed decorations.  <br>
+**Usage:** `/setpreplaceddecorations`<br>
 
-### `setrelationship`
-**Description:** Set the relationship level with a specified NPC.  
-**Valid NPCs:** Use `/printallnpcs` to see a list of valid npcs.
-**Usage:** `/setrelationship npcName amount`
+### `setrelationship`<br>
+**Description:** Set the relationship level with a specified NPC.  <br>
+**Valid NPCs:** Use `/printallnpcs` to see a list of valid npcs.<br>
+**Usage:** `/setrelationship npcName amount`<br>
 
-### `setseason`
-**Description:** Set the current season in the game.  
-**Valid Seasons:** Use `/printallseasons` to see a list of valid seasons.
-**Usage:** `/setseason seasonName`
+### `setseason`<br>
+**Description:** Set the current season in the game. <br> 
+**Valid Seasons:** Use `/printallseasons` to see a list of valid seasons.<br>
+**Usage:** `/setseason seasonName`<br>
 
-### `setstat`
-**Description:** Set a player's stat to a specific amount. 
-**Valid Stats:** Use `/printallstats` to see a list of valid stats.
-**Usage:** `/setstat statName amount`
+### `setstat`<br>
+**Description:** Set a player's stat to a specific amount.<br> 
+**Valid Stats:** Use `/printallstats` to see a list of valid stats.<br>
+**Usage:** `/setstat statName amount`<br>
 
-### `settime`<br>
+### `settime`<br><br>
 **Description:** Set the current time to a specific hour.  <br>
 **Usage:** `/settime hour`<br>
 
