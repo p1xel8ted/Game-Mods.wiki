@@ -127,11 +127,11 @@ These are commands I've added to be used in conjunction with the built-in comman
 
 ### `divorceNPC`<br>
 **Description:** Divorce the currently married NPC.  <br>
-**Notes:* The `npcName` parameter is currently not used by the code that executes this command.<br>
+**Notes:** The `npcName` parameter is currently not used by the code that executes this command.<br>
 **Usage:** `/divorceNPC npcName`<br>
 
 ### `enabledaycycle`<br>
-**Description:** Enable or disable the day cycle.<br>  
+**Description:** Enable or disable the day cycle.<br>
 **Usage:** `/enabledaycycle true|false`<br>
 
 ### `FixPets`<br>
@@ -341,7 +341,7 @@ These are commands I've added to be used in conjunction with the built-in comman
 **Valid Stats:** Use `/printallstats` to see a list of valid stats.<br>
 **Usage:** `/setstat statName amount`<br>
 
-### `settime`<br><br>
+### `settime`<br>
 **Description:** Set the current time to a specific hour.  <br>
 **Usage:** `/settime hour`<br>
 
