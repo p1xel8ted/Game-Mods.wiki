@@ -300,10 +300,10 @@ These are commands I've added to be used in conjunction with the built-in comman
 **Description:** Set the current day to windy.  <br>
 **Usage:** `/setdaywindy`<br>
 
-### `setexp`<br>
+### `setexp`
 **Description:** Set the experience points for a specified profession.<br>  
 **Valid Professions:** Use `/printallprofessions` to see a list of valid professions.<br>
-**Usage:** `/setexp professionName amount`<br>
+**Usage:** `/setexp professionName amount`
 
 ### `sethealth`<br>
 **Description:** Set the player's health.  <br>
@@ -313,9 +313,9 @@ These are commands I've added to be used in conjunction with the built-in comman
 **Description:** Set the player's mana.  <br>
 **Usage:** `/setmana amount`<br>
 
-### `setmaxfoodstats`<br>
+### `setmaxfoodstats`
 **Description:** Set the maximum food stats for the player.<br>  
-**Usage:** `/setmaxfoodstats amount`<br>
+**Usage:** `/setmaxfoodstats amount`
 
 ### `setnpcquest`<br>
 **Description:** Set a specified NPC quest. The quest is generated randomly. <br>
