@@ -12,6 +12,7 @@ Guide was compiled using a Big Sur virtual machine and absolutely no knowledge o
 ## Steps
 
 1. Download the [Sun Haven BepInEx - MacOS (Native)](https://www.nexusmods.com/sunhaven/mods/30?tab=files) version.
+> If you have a 32-bit Mac, choose file `03. BepInEx - MacOS (Native) 32bit` from the Nexus download page.
 
 ![](https://i.ibb.co/NsPDbDh/mac-3.png)
 
