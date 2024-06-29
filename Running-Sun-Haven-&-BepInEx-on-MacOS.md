@@ -7,16 +7,12 @@ Guide was compiled using a Big Sur virtual machine and absolutely no knowledge o
 ## Prerequisites
 
 * Sun Haven installed
-* Know your MacBook's architecture (x86/x64).
-> Enter `getconf LONG_BIT` into a Terminal or visit [Apple Support](https://support.apple.com/en-us/101493)
-
 
 ## Steps
 
 1. Download the [Sun Haven BepInEx - MacOS (Native)](https://www.nexusmods.com/sunhaven/mods/30?tab=files) version.
-> If you have a 32-bit Mac, choose file `03. BepInEx - MacOS (Native) 32bit` from the Nexus download page.
 
-![](https://i.ibb.co/NsPDbDh/mac-3.png)
+![](https://i.ibb.co/b39bVg9/mac-12.png)
 
 2. Right click the game in the Steam library
 - Click `Properties`
@@ -26,13 +22,12 @@ Guide was compiled using a Big Sur virtual machine and absolutely no knowledge o
 ![](https://i.ibb.co/4jFPmD5/mac-2.png)
 
 3. Extract the contents of the zip you downloaded in `Step 1` into the `Sun Haven` directory. Ensure you do not extract into a sub-directory!
-> Note - This image is from an x64 install. The x86/32-bit looks a little different, but the location remains the same.
 
-![](https://i.ibb.co/rwRkcvw/mac-1.png)
+![](https://i.ibb.co/GCjVLtM/mac-1.png)
 
 4. Right click `Sun Haven` in the title bar and click`common`
 
-![](https://i.ibb.co/0Zmk0x5/mac-4.png)![](https://i.ibb.co/0c4zfPs/mac-5.png)
+![](https://i.ibb.co/9H7Jgms/mac-11.png)![](https://i.ibb.co/0c4zfPs/mac-5.png)
 
 5. Right click the `Sun Haven` folder and click `New Terminal at folder`
 
