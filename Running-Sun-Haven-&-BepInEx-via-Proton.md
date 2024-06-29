@@ -23,7 +23,7 @@ Guide was compiled using Manjaro Plasma and Proton GE; however, the core steps r
 3. With the Properties window still open, 
  - Click `Compatibility` tab
  - Tick the `Force use of a specific Steam Play compatibility tool`.
- - Choose desired Proton from dropdown ([https://www.protondb.com/app/1432860](Sun Haven - ProtonDB))
+ - Choose desired Proton from dropdown ([Sun Haven - ProtonDB](https://www.protondb.com/app/1432860))
 
 ![](https://i.ibb.co/YbKKVbb/linux-2.png)
 
