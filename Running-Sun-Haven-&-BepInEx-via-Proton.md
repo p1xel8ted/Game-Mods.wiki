@@ -16,13 +16,14 @@ Guide was compiled using Manjaro Plasma and Proton GE; however, the core steps r
 ![](https://i.ibb.co/yWDJS7G/linux-0.png) 
 
 2. Add `WINEDLLOVERRIDES="winhttp=n,b" %command%` to the Launch Options
+> For reference, I use these launch options with ProtonGE `WINEDLLOVERRIDES="winhttp=n,b" PROTON_NO_D3D10=1 DXVK_ASYNC=1 %command%`
 
 ![](https://i.ibb.co/ZcKkZcY/linux-1.png)
 
 3. With the Properties window still open, 
- - Click `Compatibly` tab
+ - Click `Compatibility` tab
  - Tick the `Force use of a specific Steam Play compatibility tool`.
- - Choose desired Proton from dropdown
+ - Choose desired Proton from dropdown ([https://www.protondb.com/app/1432860](Sun Haven - ProtonDB))
 
 ![](https://i.ibb.co/YbKKVbb/linux-2.png)
 
