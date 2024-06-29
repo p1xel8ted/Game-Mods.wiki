@@ -1,1 +1,1 @@
-Welcome to the Game-Mods wiki!
+Use menu to the right ----------------------------------->
