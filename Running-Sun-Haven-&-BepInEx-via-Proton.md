@@ -1,4 +1,8 @@
-## Prequisites
+## Notes
+
+Guide was compiled using Manjaro Plasma and Proton GE; however, the core steps remain the same.
+
+## Prerequisites
 
 * Sun Haven installed
 * Ensure Proton/Proton GE are installed and visible in Steam.
