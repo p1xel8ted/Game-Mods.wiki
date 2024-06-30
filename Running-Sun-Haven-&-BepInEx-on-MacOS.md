@@ -1,8 +1,7 @@
-# **Work in Progress**
-
 ## Notes
 
-Guide was compiled using a Big Sur virtual machine and absolutely no knowledge of MacOS.
+Guide was compiled using a Big Sur virtual machine (and later verified on a Sonoma machine) and absolutely no knowledge of MacOS.
+> Notes for the Sonoma machine - the OS was blocking the application from running, so ensure you allow it in settings.
 
 ## Prerequisites
 
@@ -38,9 +37,9 @@ Guide was compiled using a Big Sur virtual machine and absolutely no knowledge o
 ![](https://i.ibb.co/cykzB9c/mac-7.png)
 
 7. At this point, we can test the installation by entering `./run_bepinex.sh` into the Terminal
-> If the game loads, proceed. If not, go back and check the steps.
+> You may get a security warning like the one pictured, to resolve - System Settings > Privacy & Security > Scroll down to the Security seciton > Allow Anyway. Re-do Step 7.
 
-![](https://i.ibb.co/s5ZNXXJ/mac-8.png)
+![](https://i.ibb.co/1Q6xpmy/mac-8.png)
 
 8. In the Terminal window, enter `pwd` to output the current directory - copy this.
 
