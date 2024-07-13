@@ -3,6 +3,8 @@
 Guide was compiled using a Big Sur virtual machine (and later verified on a Sonoma machine) and absolutely no knowledge of MacOS.
 > Notes for the Sonoma machine - the OS was blocking the application from running, so ensure you allow it in settings.
 
+If you've been directed here for Graveyard Keeper, the core steps are the same.
+
 ## Prerequisites
 
 * Sun Haven installed
