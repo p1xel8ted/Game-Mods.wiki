@@ -1,6 +1,7 @@
 ## Notes
 
-Guide was compiled using Manjaro Plasma and Proton GE; however, the core steps remain the same.
+* Guide was compiled using Manjaro Plasma and Proton GE; however, the core steps remain the same.
+* If you've been directed here for Graveyard Keeper, the core steps are the same.
 
 ## Prerequisites
 
